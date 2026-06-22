@@ -1,0 +1,16 @@
+name: Add / update a browser
+description: Suggest a new AI consumer browser or a correction
+labels: ["entry"]
+body:
+  - type: input
+    id: name
+    attributes: { label: Browser name }
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: Official homepage URL }
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes: { label: Org, category, open source?, license, what the AI does }
+    validations: { required: true }
