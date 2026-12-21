@@ -1,14 +1,14 @@
-"""AI Web Browsers Directory — curated registry.
+"""AI Web Browsers Directory: curated registry.
 
-A catalog of **consumer web browsers with built-in AI** — browsers built around
+A catalog of **consumer web browsers with built-in AI**: browsers built around
 an AI agent, mainstream browsers that ship an AI assistant, and AI-enhanced
 productivity browsers.
 
-This is the *end-user browser* catalog — distinct from a list of frameworks that
+This is the *end-user browser* catalog: distinct from a list of frameworks that
 drive a browser for you (see "browser agents"). Each entry records: name, org,
 category, whether the browser itself is open source, its license (or
 "Proprietary"), a short note, and the official homepage. The AI features in these
-browsers are generally proprietary even when the browser engine is open source —
+browsers are generally proprietary even when the browser engine is open source -
 that nuance is called out in the notes. Uncertain entries/URLs are omitted.
 """
 
@@ -45,7 +45,7 @@ class Browser:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public AI consumer browsers (links only).
+# Registry: curated, public AI consumer browsers (links only).
 # open_source reflects the browser itself; AI features are generally proprietary.
 # ---------------------------------------------------------------------------
 BROWSERS: list[Browser] = [

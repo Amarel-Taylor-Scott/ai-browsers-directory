@@ -10,7 +10,7 @@ import main as cli
 
 
 def test_registry_nonempty():
-    # Small, fast-moving space — curated for accuracy, not padded.
+    # Small, fast-moving space: curated for accuracy, not padded.
     assert len(data.BROWSERS) >= 7
 
 

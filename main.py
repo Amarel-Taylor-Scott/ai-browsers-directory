@@ -1,4 +1,4 @@
-"""AI Web Browsers Directory — CLI.
+"""AI Web Browsers Directory: CLI.
 
 Search, filter, and export a curated registry of AI consumer browsers, and
 regenerate the README from it.
