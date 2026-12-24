@@ -1,0 +1,9 @@
+{"from": "github:Amarel-Taylor-Scott/ai-browsers-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browsers-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/ai-browsers-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-browsers-directory/README.md#legend", "to": "github:Amarel-Taylor-Scott/ai-browsers-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-browsers-directory/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/ai-browsers-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-browsers-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/ai-browsers-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-browsers-directory/data.py", "to": "github:Amarel-Taylor-Scott/ai-browsers-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-browsers-directory/main.py", "to": "github:Amarel-Taylor-Scott/ai-browsers-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-browsers-directory/report.py", "to": "github:Amarel-Taylor-Scott/ai-browsers-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-browsers-directory/tests", "to": "github:Amarel-Taylor-Scott/ai-browsers-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
